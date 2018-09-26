@@ -9,5 +9,5 @@
 * How to have a mob shard
 * How to have a spawner
 * How to use a spawner
-* Increase the level of the sword
-* Increase the level of the shard
+* Increase your sword
+* Increase your shard
