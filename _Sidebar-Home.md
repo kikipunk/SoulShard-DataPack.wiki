@@ -15,3 +15,4 @@
 
 ### Other
 * [Mob list](https://github.com/kikipunk/SoulShard-DataPack/wiki/Mob-list)
+* [Give](https://github.com/kikipunk/SoulShard-DataPack/wiki/Give)
