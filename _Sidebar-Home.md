@@ -11,3 +11,5 @@
 * [How to use a spawner](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-use-a-spawner)
 * [Increase your sword](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-sword)
 * [Increase your shard](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-shard)
+
+* [Mob list](https://github.com/kikipunk/SoulShard-DataPack/wiki/Mob-list)
