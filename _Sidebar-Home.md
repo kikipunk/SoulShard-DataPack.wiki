@@ -12,4 +12,6 @@
 * [Increase your sword](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-sword)
 * [Increase your shard](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-shard)
 
+
+### Other
 * [Mob list](https://github.com/kikipunk/SoulShard-DataPack/wiki/Mob-list)
