@@ -1,1 +1,1 @@
-How to have a spawner
+### Just mine a vanilla spawner
