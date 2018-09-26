@@ -1,6 +1,9 @@
 ### Souls
 * /give @p minecraft:firework_star{mobtype:4s,soul:1b,display:{Name:"{\"text\":\"§7Chicken Soul\"}",Lore:["§7Loot on creature body"," "]}} 1
 
+### Empty Shard
+* /give @p minecraft:emerald{tier: 0b, mobtype: 0s, display: {Lore: ["§r§7Drop this shard into an altar", "§r§7with creature souls"], Name: "{\"text\":\"§r§bEmpty Shard\"}"}, mobshard: 0b, shard: 1b}
+
 ### Shard Tier 1 to Tier 5
 * /give @p minecraft:emerald{tier: 1b, HideFlags: 63, mobtype: 4s, display: {Lore: ["§r§7Tier 1", "§r§7Souls 128/256"], Name: "{\"text\":\"§r§aChicken Shard\"}"}, Enchantments: [{lvl: 1, id: "minecraft:unbreaking"}], souls: 128s, spawnerok: 1b, mobshard: 1b, shard: 1b}
 * /give @p minecraft:emerald{tier: 2b, HideFlags: 63, mobtype: 4s, display: {Lore: ["§r§7Tier 2", "§r§7Souls 256/512"], Name: "{\"text\":\"§r§aChicken Shard\"}"}, Enchantments: [{lvl: 1, id: "minecraft:unbreaking"}], souls: 256s, spawnerok: 1b, mobshard: 1b, shard: 1b}
