@@ -7,7 +7,7 @@
 * [How to have a soulstealer sword](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-have-a-soulstealer-sword)
 * [How to have a souls](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-have-a-souls)
 * [How to have a mob shard](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-have-a-mob-shard)
-* [How to have a spawner](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-use-a-spawner)
+* [How to have a spawner](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-have-a-spawner)
 * [How to use a spawner](https://github.com/kikipunk/SoulShard-DataPack/wiki/How-to-use-a-spawner)
 * [Increase your sword](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-sword)
 * [Increase your shard](https://github.com/kikipunk/SoulShard-DataPack/wiki/Increase-your-shard)
