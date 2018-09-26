@@ -1,0 +1,1 @@
+![altar.png](http://mapmaking.fr/datapack/image/altar.png)
