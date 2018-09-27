@@ -15,4 +15,6 @@
 
 ## Video:
 
-<video src="https://youtu.be/QojU2810uwg" width="320" height="200" controls preload></video>
+<video width="320" height="200" controls preload> 
+    <source src="https://youtu.be/QojU2810uwg"></source>
+</video>
