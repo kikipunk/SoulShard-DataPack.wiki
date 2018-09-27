@@ -16,5 +16,5 @@
 ## Video:
 
 <video width="320" height="200" controls preload> 
-    <source src="https://youtu.be/QojU2810uwg"></source>
+    <source src="http://mapmaking.fr/datapack/video/soulshard.mp4"></source>
 </video>
