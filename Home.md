@@ -13,4 +13,4 @@ Current Features:
 * Survival and Multiplayer friendly
 * Low lag
 
-## Video soon
+## Video
