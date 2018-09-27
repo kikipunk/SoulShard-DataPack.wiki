@@ -16,3 +16,8 @@
 ## Downloads
 
 Now on curseforge! [https://minecraft.curseforge.com/projects/mechanization-datapack](https://minecraft.curseforge.com/projects/mechanization-datapack)
+
+
+## Video
+
+![](http://mapmaking.fr/datapack/video/soulshard.png)
