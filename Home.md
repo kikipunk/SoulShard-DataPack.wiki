@@ -20,4 +20,4 @@ Now on curseforge! [https://minecraft.curseforge.com/projects/mechanization-data
 
 ## Video
 
-![](http://mapmaking.fr/datapack/video/soulshard.png)
+[![](http://mapmaking.fr/datapack/video/soulshard.png)](https://youtu.be/QojU2810uwg)
