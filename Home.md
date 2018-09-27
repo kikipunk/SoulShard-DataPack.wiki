@@ -13,8 +13,14 @@
 * Survival and Multiplayer friendly
 * Low lag
 
-## Video:
+## Wiki
 
-<video width="320" height="200" controls preload> 
-    <source src="http://mapmaking.fr/datapack/video/soulshard.mp4"></source>
-</video>
+[Check out the wiki](https://github.com/kikipunk/SoulShard-DataPack/wiki)
+
+## Installation 
+
+[Instructions](https://github.com/kikipunk/SoulShard-DataPack/wiki/Installation)
+
+## Downloads
+
+Now on curseforge! [https://minecraft.curseforge.com/projects/mechanization-datapack](https://minecraft.curseforge.com/projects/mechanization-datapack)
