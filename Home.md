@@ -2,7 +2,7 @@
 ![SoulShard](http://mapmaking.fr/datapack/image/soulshard.png)
 
 
-Current Features:
+## Current Features:
 
 * Soulstealer sword
 * Shard can host all creatures in the game
@@ -13,4 +13,6 @@ Current Features:
 * Survival and Multiplayer friendly
 * Low lag
 
-## Video
+## Video:
+
+<video src="https://youtu.be/QojU2810uwg" width="320" height="200" controls preload></video>
