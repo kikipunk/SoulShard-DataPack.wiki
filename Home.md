@@ -15,8 +15,7 @@
 
 ## Downloads
 
-Now on curseforge! [https://minecraft.curseforge.com/projects/mechanization-datapack](https://minecraft.curseforge.com/projects/mechanization-datapack)
-
+Now on curseforge! [https://minecraft.curseforge.com/projects/soulshard-datapack](https://minecraft.curseforge.com/projects/soulshard-datapack)
 
 ## Video
 
