@@ -1,6 +1,6 @@
 ### Spawn Zone
 
-9x9 with spawner at center
+* 9x9 with spawner at center
 
 ### Distance player for spawner active
 
@@ -18,6 +18,11 @@
 * Tier 4: 10s
 * Tier 5: 5s
 
-*[Check config to change this](https://github.com/kikipunk/SoulShard-DataPack/wiki/Config)
+* [Check config to change this](https://github.com/kikipunk/SoulShard-DataPack/wiki/Config)
 
-### Time between to spawn
+### Max entity in spawner area
+
+* 20 creature in radius of 10 around the spawner
+
+* [Check config to change this](https://github.com/kikipunk/SoulShard-DataPack/wiki/Config)
+
