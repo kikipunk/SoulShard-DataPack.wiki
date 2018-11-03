@@ -19,4 +19,5 @@
 * [Mob list](https://github.com/kikipunk/SoulShard-DataPack/wiki/Mob-list)
 * [Give](https://github.com/kikipunk/SoulShard-DataPack/wiki/Give)
 * [Config](https://github.com/kikipunk/SoulShard-DataPack/wiki/Config)
+* [Uninstall](https://github.com/kikipunk/SoulShard-DataPack/wiki/Uninstall)
 
