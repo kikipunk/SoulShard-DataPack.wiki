@@ -55,3 +55,11 @@
 * zombie_horse mobtype:55s
 * zombie_pigman mobtype:56s
 * zombie_villager mobtype:57s
+
+* cat mobtype:58s
+* trader_llama mobtype:59s
+* fox mobtype:60s
+* panda mobtype:61s
+* ravager mobtype:62s
+* pillager mobtype:63s
+* wandering_trader mobtype:64s
