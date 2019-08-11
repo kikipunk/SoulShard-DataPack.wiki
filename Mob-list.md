@@ -22,7 +22,8 @@
 * iron_golem mobtype:22s
 * llama mobtype:23s
 * magma_cube mobtype:24s
-* mooshroom mobtype:25s
+* red mooshroom mobtype:25s
+* brown mooshroom mobtype:250s
 * mule mobtype:26s
 * ocelot mobtype:27s
 * parrot mobtype:28s
