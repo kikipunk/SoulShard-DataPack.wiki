@@ -64,3 +64,4 @@
 * ravager mobtype:62s
 * pillager mobtype:63s
 * wandering_trader mobtype:64s
+* bee mobtype:65s
