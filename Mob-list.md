@@ -65,3 +65,8 @@
 * pillager mobtype:63s
 * wandering_trader mobtype:64s
 * bee mobtype:65s
+
+* Strider mobtype:66s
+* Hoglin mobtype:67s
+* Piglin mobtype:68s
+* Zoglin mobtype:69s
