@@ -54,7 +54,7 @@
 * wolf mobtype:53s
 * zombie mobtype:54s
 * zombie_horse mobtype:55s
-* zombie_pigman mobtype:56s
+* zombie_pigman/zombified_piglin mobtype:56s
 * zombie_villager mobtype:57s
 
 * cat mobtype:58s
