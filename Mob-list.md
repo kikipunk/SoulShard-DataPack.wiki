@@ -70,3 +70,5 @@
 * Hoglin mobtype:67s
 * Piglin mobtype:68s
 * Zoglin mobtype:69s
+
+* Piglin Brute mobtype: 70s
