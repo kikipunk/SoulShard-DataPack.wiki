@@ -4,4 +4,4 @@
 
 ### For each craft it will be necessary that the cauldron is not empty
 
-### It is composed of 8 end_stone, 4 glowstone and 1 cauldron
+### It is composed of 1 Cauldron, 4 Amethyst Block and 1 Sea Lantern
