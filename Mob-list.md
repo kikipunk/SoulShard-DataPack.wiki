@@ -65,10 +65,18 @@
 * pillager mobtype:63s
 * wandering_trader mobtype:64s
 * bee mobtype:65s
-
 * Strider mobtype:66s
 * Hoglin mobtype:67s
 * Piglin mobtype:68s
 * Zoglin mobtype:69s
-
 * Piglin Brute mobtype: 70s
+* Axolotl mobtype: 71s
+* Goat mobtype: 72s
+* Glow Squid mobtype: 73s
+* Tadpole mobtype: 74s
+* Frog mobtype: 75s
+* Warden mobtype: 76s
+* Allay mobtype: 77s
+* Camel mobtype: 78s
+* Sniffer mobtype: 79s
+
