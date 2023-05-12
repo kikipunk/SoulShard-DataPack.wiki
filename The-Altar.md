@@ -1,4 +1,4 @@
-![altar.png](http://mapmaking.fr/datapack/image/Altar.png)
+![altar.png](https://mapmaking.fr/datapack/img/soulshard1.png)
 
 ### The altar is used for all the "craft" of the data pack.
 
